@@ -1,1 +1,3 @@
-Welcome to the NeuralNetPlayground wiki!
+# Demos:
+
+- [[Binary classification|demo_nn]]
