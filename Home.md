@@ -1,3 +1,8 @@
-# Demos:
+Welcome to NeuralNetPlayground wiki.
 
-- [[Binary classification|demo_nn]]
+## Quick Links
+
+- [[Overview of the GUI]]
+- [[Sample Run]]
+- [[Training Tips]]
+- [[Demos]]
