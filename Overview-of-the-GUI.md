@@ -1,8 +1,10 @@
-As seen on the [TensorFlow Neural Network playground][1], below is a snapshot of what is produced if the program runs successfully on your system:
+As seen on the [TensorFlow Neural Network playground][1], below is a snapshot
+of what is produced if the program runs successfully on your system:
 
 ![screenshot][2]
 
-There are several widgets and areas that are of primary concern which we will go through:
+There are several widgets and areas that are of primary concern which we will
+go through:
 
 - [[Data]]
 - [[Inputs]]

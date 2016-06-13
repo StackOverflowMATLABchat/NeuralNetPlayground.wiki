@@ -29,7 +29,9 @@ The neural network ran for 215 iterations, and we get the following window:
 
 ![sample run][1]
 
-We see that the positive data is clustered in a region of blue while the negative data is clustered in a region of orange.  This means the neural network successfully classified most (if not all) of the data points.
+We see that the positive data is clustered in a region of blue while the
+negative data is clustered in a region of orange.  This means the neural
+network successfully classified most (if not all) of the data points.
 
 
 [1]: http://i.stack.imgur.com/YQdrm.png
