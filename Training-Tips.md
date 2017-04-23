@@ -19,7 +19,9 @@ some tips you can try:
   regression, use hidden layers and specify `Tanh`, `Sigmoid` or `ReLu` 
   for their activation functions, then use `linear` for the output layer.  
   For classification, ensure you use `Tanh`, `Sigmoid` or `ReLu` for the
-  hidden layers and one of `Tanh` or `Sigmoid` for the output layer.
+  hidden layers and one of `Tanh` or `Sigmoid` for the output layer. If 
+  you would like to perform logistic regression, specify no hidden layers
+  and choose the `Sigmoid` activation function for the output layer.
 
 - Changing the number of hidden layers: If the dataset is rather difficult to
   train, try increasing the number of hidden layers.
