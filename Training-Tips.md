@@ -13,11 +13,13 @@ some tips you can try:
   desired output is slowly getting to where you want it to go, try increasing
   the learning rate.
 
-- Change the [activation function][3]: If you are performing regression, using
-  `Tanh`, `Sigmoid` or `ReLu` for the activation function will not give good
-  results.  Use a linear activation function instead. The same can be said for
-  classification where linear is not good in that area.  Ensure you use
-  `Tanh`, `Sigmoid` or `ReLu` when perform classification.
+- Change the [activation function][3]: If you are performing linear regression, 
+  using a network with no hidden layers and specifying a `linear` output 
+  activation function should suffice.  If you are performing non-linear 
+  regression, use hidden layers and specify `Tanh`, `Sigmoid` or `ReLu` 
+  for their activation functions, then use `linear` for the output layer.  
+  For classification, ensure you use `Tanh`, `Sigmoid` or `ReLu` for the
+  hidden layers and one of `Tanh` or `Sigmoid` for the output layer.
 
 - Changing the number of hidden layers: If the dataset is rather difficult to
   train, try increasing the number of hidden layers.
